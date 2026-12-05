@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.pradipmaroli.kioku",
       "adaptiveIcon": {
         "backgroundColor": "#17152B",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -30,6 +31,12 @@
           "imageWidth": 240
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3d05814c-637b-4dee-ba8c-a8e4bc963784"
+      }
+    },
+    "owner": "pradipmaroli"
   }
 }
