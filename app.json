@@ -10,9 +10,9 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.pradipmaroli.kioku",
+      "package": "com.kioku",
       "adaptiveIcon": {
-        "backgroundColor": "#17152B",
+        "backgroundColor": "#0077FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -26,9 +26,9 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#17152B",
+          "backgroundColor": "#24BEFA",
           "image": "./assets/splash-icon.png",
-          "imageWidth": 240
+          "imageWidth": 320
         }
       ]
     ],

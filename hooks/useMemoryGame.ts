@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-import { EMOJIS, FLIP_BACK_DELAY_MS } from '../constants/game';
+import { EMOJIS, FLIP_BACK_DELAY_MS, PAIR_COUNT } from '../constants/game';
 import type { Card } from '../types/card';
 
 function shuffle<T>(items: T[]): T[] {
@@ -17,7 +17,8 @@ function shuffle<T>(items: T[]): T[] {
 }
 
 function createDeck(): Card[] {
-  const pairs = EMOJIS.flatMap((emoji) => [emoji, emoji]);
+  const chosen = shuffle([...EMOJIS]).slice(0, PAIR_COUNT);
+  const pairs = chosen.flatMap((emoji) => [emoji, emoji]);
 
   return shuffle(pairs).map((emoji, index) => ({
     id: index,
